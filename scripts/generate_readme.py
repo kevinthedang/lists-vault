@@ -46,7 +46,7 @@ def build_section(section):
     if not section_path.exists():
         return ""
 
-    md = f"#### {section.capitalize()}\n"
+    md = f"#### {section.replace('-', ' ').title()}\n"
     entries = []
     
     # Only scan markdown files directly in the section folder
