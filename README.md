@@ -12,11 +12,15 @@
 #### Tools
 * [Ansible](tools/ansible.md) — Open Source Automation System
 * [Docker](tools/docker.md) — Package and Run Application in Lightweight Containers
-* [Java](tools/java.md) — The General-Purpose, Object-Oriented Programming Language
 * [MakeMKV](tools/makemkv.md) — Media Ripping Software
 * [Network UPS Tools](tools/nut.md) — Monitor, Control, and Coordinate Your UPS
-* [OpenCode](tools/opencode.md) — Open-Source Coding Agent
 
 #### Hardware
 * [Arduino](hardware/arduino.md) — An Open-Source Electronics Platform for Hardware Projects with Microcontrollers
+
+#### Ai
+* [OpenCode](ai/opencode.md) — Open-Source Coding Agent
+
+#### Language
+* [Java](language/java.md) — The General-Purpose, Object-Oriented Programming Language
 
