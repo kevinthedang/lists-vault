@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 README_PATH = ROOT / "README.md"
 
 # Update when adding a new section to the lists-vault repository
-SECTIONS = ["services", "tools", "hardware", "ai", "language"]
+SECTIONS = ["services", "tools", "media-tools", "hardware", "ai", "language"]
 
 HEADER = """<div align="center">
   <h1>Lists of Information</h1>
@@ -46,7 +46,7 @@ def build_section(section):
     if not section_path.exists():
         return ""
 
-    md = f"#### {section.capitalize()}\n"
+    md = f"#### {section.replace('-', ' ').title()}\n"
     entries = []
     
     # Only scan markdown files directly in the section folder
