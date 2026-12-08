@@ -14,7 +14,7 @@
 * [Docker](tools/docker.md) — Package and Run Application in Lightweight Containers
 * [Network UPS Tools](tools/nut.md) — Monitor, Control, and Coordinate Your UPS
 
-#### Media-tools
+#### Media Tools
 * [MakeMKV](media-tools/makemkv.md) — Media Ripping Software
 
 #### Hardware
