@@ -1,11 +1,11 @@
 <div align="center">
   <h1>Homelab</h1>
-  <h4>A guide to building and managing a personal homelab</h4>
+  <h4>Learning, Building, and Documenting the Homelab</h4>
 </div>
 
 Quick interlude: [What is a HomeLab?](https://www.howtogeek.com/what-is-a-homelab-and-how-do-you-start-one/)
 
-## What the HomeLab?
+## What the Homelab?
 
 A homelab is a personal environment for hosting services and experimenting with computers, networking, storage, and software. It can range from a Raspberry Pi running a DNS blocker to a rack of servers running virtual machines and containers.
 
