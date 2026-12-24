@@ -4,6 +4,9 @@
 
 ### List Directory
 
+#### Projects
+* [Homelab](projects/homelab.md) — A guide to building and managing a personal homelab
+
 #### Services
 * [Fail2Ban](services/fail2ban.md) — The Open-Source Intrusion Prevention Software
 * [Jellyfin](services/jellyfin.md) — The Free Software Media System
