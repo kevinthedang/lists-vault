@@ -5,7 +5,7 @@
 ### List Directory
 
 #### Projects
-* [Homelab](projects/homelab.md) — A guide to building and managing a personal homelab
+* [Homelab](projects/homelab.md) — Learning, Building, and Documenting the Homelab
 
 #### Services
 * [Fail2Ban](services/fail2ban.md) — The Open-Source Intrusion Prevention Software
